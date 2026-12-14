@@ -1,0 +1,17 @@
+pair,same_answer,guard_pass,model,dimensions,similarity
+1,False,False,gemini-embedding-001,3072,0.8732727663770229
+2,False,False,gemini-embedding-001,3072,0.9102159931345775
+3,False,False,gemini-embedding-001,3072,0.9214693713685828
+4,False,False,gemini-embedding-001,3072,0.942614785145048
+5,False,False,gemini-embedding-001,3072,0.9499965059890922
+6,False,False,gemini-embedding-001,3072,0.9175558240086155
+7,False,False,gemini-embedding-001,3072,0.8894509088783427
+8,False,False,gemini-embedding-001,3072,0.859507090647653
+9,True,True,gemini-embedding-001,3072,0.9296156615119863
+10,True,True,gemini-embedding-001,3072,0.9955066956191734
+11,True,True,gemini-embedding-001,3072,0.9782172994680216
+12,True,True,gemini-embedding-001,3072,0.94609949994809
+13,True,True,gemini-embedding-001,3072,0.9499159028999725
+14,True,True,gemini-embedding-001,3072,0.9759103144241974
+15,True,True,gemini-embedding-001,3072,0.9695695161193739
+16,True,True,gemini-embedding-001,3072,0.9625750354042161

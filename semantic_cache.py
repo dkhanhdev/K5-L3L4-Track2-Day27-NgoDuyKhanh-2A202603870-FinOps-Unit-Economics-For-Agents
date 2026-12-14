@@ -1,7 +1,10 @@
 import os
 import time
 import numpy as np
+from dotenv import load_dotenv
 from google import genai
+
+load_dotenv(encoding="utf-8-sig")
 
 # Khởi tạo client (cần thiết lập biến môi trường GEMINI_API_KEY)
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
